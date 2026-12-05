@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170">
+  <style>
+    .snow{fill:#fff;animation:fall linear infinite}
+    @keyframes fall{from{transform:translateY(-20px)}to{transform:translateY(190px)}}
+    .fa{animation:wave .8s infinite}
+    .fb{animation:wave .8s -.4s infinite}
+    @keyframes wave{0%,49.9%{opacity:1}50%,100%{opacity:0}}
+  </style>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b0f45"/>
+      <stop offset="1" stop-color="#070420"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="170" rx="16" fill="url(#bg2)"/>
+
+  <!-- neve caindo -->
+  <circle class="snow" cx="80"  cy="0" r="2" style="animation-duration:6s"/>
+  <circle class="snow" cx="190" cy="0" r="1.5" style="animation-duration:8s;animation-delay:-3s"/>
+  <circle class="snow" cx="300" cy="0" r="2" style="animation-duration:7s;animation-delay:-1s"/>
+  <circle class="snow" cx="420" cy="0" r="1.5" style="animation-duration:9s;animation-delay:-5s"/>
+  <circle class="snow" cx="520" cy="0" r="2" style="animation-duration:6.5s;animation-delay:-2s"/>
+  <circle class="snow" cx="690" cy="0" r="1.5" style="animation-duration:7.5s;animation-delay:-4s"/>
+  <circle class="snow" cx="780" cy="0" r="2" style="animation-duration:8.5s;animation-delay:-6s"/>
+  <circle class="snow" cx="890" cy="0" r="1.5" style="animation-duration:6s;animation-delay:-2.5s"/>
+  <circle class="snow" cx="1000" cy="0" r="2" style="animation-duration:7s;animation-delay:-5.5s"/>
+  <circle class="snow" cx="1120" cy="0" r="1.5" style="animation-duration:9s;animation-delay:-1.5s"/>
+
+  <!-- chão de neve -->
+  <ellipse cx="600" cy="150" rx="700" ry="22" fill="#e0f2fe"/>
+  <rect y="150" width="1200" height="20" fill="#e0f2fe"/>
+
+  <text x="80" y="95" font-family="'Courier New',monospace" font-size="20"
+        fill="#e9d5ff" letter-spacing="2">obrigado pela visita!</text>
+
+  <!-- pinguim original -->
+  <g transform="translate(558,40) scale(6)" shape-rendering="crispEdges">
+    <!-- chapéu de festa -->
+    <path fill="#ffffff" d="M6 0h2v1h-2z"/>
+    <path fill="#f472b6" d="M6 1h2v1h-2zM5 3h4v1h-4z"/>
+    <path fill="#facc15" d="M5 2h4v1h-4zM4 4h6v1h-6z"/>
+    <!-- corpo -->
+    <path fill="#1f2a44" d="M4 5h6v1h-6zM3 6h8v3h-8zM2 9h10v5h-10zM3 14h8v1h-8zM4 15h6v1h-6zM1 10h1v3h-1z"/>
+    <!-- olhos, barriga -->
+    <path fill="#ffffff" d="M5 7h1v1h-1zM8 7h1v1h-1zM5 9h4v1h-4zM4 10h6v4h-6zM4 14h6v1h-6zM5 15h4v1h-4z"/>
+    <!-- bochechas, bico, pés -->
+    <path fill="#f9a8d4" d="M4 8h1v1h-1zM9 8h1v1h-1z"/>
+    <path fill="#fb923c" d="M6 8h2v1h-2zM4 16h2v1h-2zM8 16h2v1h-2z"/>
+    <!-- aceno: dois quadros alternando -->
+    <path class="fa" fill="#1f2a44" d="M12 10h1v3h-1z"/>
+    <path class="fb" fill="#1f2a44" d="M12 8h1v2h-1zM13 6h1v2h-1z"/>
+  </g>
+</svg>
