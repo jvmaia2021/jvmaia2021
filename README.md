@@ -6,12 +6,12 @@
   <a href="https://linkedin.com/in/joao-vmaia"><img src="https://img.shields.io/badge/LinkedIn-Conectar-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://instagram.com/j.vmaia"><img src="https://img.shields.io/badge/Instagram-@j.vmaia-db2777?style=for-the-badge&logo=instagram&logoColor=white"></a>
   <a href="https://joaopessoamaia.substack.com"><img src="https://img.shields.io/badge/Substack-Ler-f97316?style=for-the-badge&logo=substack&logoColor=white"></a>
-  <a href="mailto:jvpm1214@gmail.com"><img src="https://img.shields.io/badge/E--mail-Enviar-2563eb?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="mailto:jmaia@alunos.utfpr.edu.br"><img src="https://img.shields.io/badge/E--mail-Enviar-2563eb?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
 ## ✦ Sobre mim
 
-Olá! Sou o João, estudante de **Ciência da Computação na UTFPR**, em Campo Mourão. Vim de Manaus e curto criar coisas, de jogos em Python a mods de Minecraft e projetos que resolvem problemas da cidade.
+Olá! Sou o João, estudante de **Ciência da Computação na UTFPR**, em Campo Mourão. Natural de Manaus, gosto de transformar ideias em projetos, desde projetos que resolvem problemas da cidadede, até jogos em Python a mods de Minecraft.
 
 ## 🛠️ Tecnologias
 
@@ -49,7 +49,6 @@ Olá! Sou o João, estudante de **Ciência da Computação na UTFPR**, em Campo 
 ## 📊 Estatísticas
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jvmaia2021&layout=compact&theme=tokyonight&hide_border=true" height="160">
   <img src="https://streak-stats.demolab.com?user=jvmaia2021&theme=tokyonight&hide_border=true" height="160">
 </p>
 
