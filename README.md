@@ -55,3 +55,5 @@ Olá! Sou o João, estudante de **Ciência da Computação na UTFPR**, em Campo 
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt="Pinguim de chapéu de festa acenando">
 </p>
+
+<p align="center">🧊 Feito enquanto tentava virar o iceberg · Aberto a contatos e parcerias!</p>
