@@ -46,6 +46,13 @@ Olá! Sou o João, estudante de **Ciência da Computação na UTFPR**, em Campo 
 
 - **Ideathon:** idealizei e projetei uma solução tecnológica para a saúde pública e, junto com a equipe, tiramos a ideia do papel e a transformamos em uma empresa.
 
+## 📌 Interesses
+
+- **Jogos**
+- **Govtechs**
+- **IA**
+- **Educação** 
+
 ## 📊 Estatísticas
 
 <p align="center">
